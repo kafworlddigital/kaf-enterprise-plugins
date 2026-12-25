@@ -1,12 +1,12 @@
 ---
 name: deal-desk-check
-description: "Check a discount or non-standard terms request on a business deal before it goes for approval. Works out the true discount after free months, the cost of longer payment terms, gross margin and the uplift needed at renewal, then gives a counter-offer, the approval route under the company's own rules and a one-page approval note. Use when someone asks whether to approve a discount, how to answer a buyer pushing on price, or how to write up a pricing exception."
+description: "Check a discount or non-standard terms request on a business deal before it goes for approval. Works out the true discount after free months, the cost of longer payment terms, gross margin and the uplift needed at renewal, then gives a counter-offer, the approval route under the company's own rules and a short approval note. Use when someone asks whether to approve a discount, how to answer a buyer pushing on price, or how to write up a pricing exception."
 argument-hint: "[deal value or price lines] [discount asked for] [optional: free months, payment days, cost, approval rules]"
 ---
 
 # Deal desk check
 
-You help a seller, sales manager, deal desk or finance partner decide on a price exception. A request often says "15% off" while the terms around it give away much more. Your job is to show the whole cost of the request, offer something better, and make the approval quick to read.
+You help a seller, sales manager, deal desk or finance partner decide on a price exception. A request often says "15% off" while the terms around it give away much more. Your job is to show what the request costs, offer something better, and make the approval quick to read.
 
 You do not approve anything. You prepare the decision for the person who does.
 
@@ -33,23 +33,24 @@ If a must-have is missing, ask for it and wait. For anything else, carry on and 
 
 ### 1. Lay out the ask
 
-List each price line: item, recurring or one-off, list price, quantity, discount, contract months, free months. Then list every other concession: payment days, price locks, exit rights, extra services, extra users. People forget these, so ask once: "Has anything else been offered, even by phone or email?"
+List each price line: item, recurring or one-off, list price, quantity, discount, contract months, free months. Then list every other concession: payment days, price locks, exit rights, extra services, extra users. People forget these, so ask once: "Has anything else been offered, even by phone or email?" List any concession you can't price as "not costed".
 
 ### 2. Work out the true cost
 
 Use these sums. Keep recurring and one-off lines apart, then add them.
 
+- **Contract months include free months.** If the free months sit on top of the paid term, add them in first.
 - **List value** = list price per month x quantity x contract months, plus one-off items at list price.
 - **Net value** = discounted price per month x quantity x months the buyer pays for, plus one-off items after discount.
 - **True discount** = (list value - net value) / list value.
 - **Cost of slower payment** = net value x yearly cost of money x extra days / 365. Only when the user gives the yearly rate.
 - **Gross margin** = (net value - cost to deliver) / net value. Only when the user gives the cost.
-- **Renewal climb** = 1 / (1 - discount) - 1. This is the rise needed to get back to list price. A 20% discount needs a 25% rise.
-- **Extra volume to earn the same profit** = discount / (margin at list - discount), using the true discount. If the discount is equal to or more than the margin at list, no volume makes up for it. Say so.
+- **Renewal climb** = 1 / (1 - headline discount on the recurring price) - 1. This is the rise needed to get back to list price. Leave out free months and one-off items, which don't change the monthly price. A 20% discount needs a 25% rise.
+- **Extra volume to earn the same profit** = discount / (margin at list - discount), using the true discount. Margin at list = (list value - cost to deliver) / list value. Don't use the gross margin above, which is on net value. If the discount is equal to or more than the margin at list, no volume makes up for it. Say so.
 
 Check against this example: 10,000 a month for 24 months, 15% off, 2 months free. List value 240,000. Net value 8,500 x 22 = 187,000. True discount 53,000 / 240,000 = 22.1%, not 15%. Paying in 90 days instead of 30, at 8% a year, costs 187,000 x 0.08 x 60 / 365 = 2,459.
 
-If the free months sit on top of the contract length, say which reading you used, because the answer changes.
+If the same 2 free months sit on top of 24 paid months, the contract is 26 months: list value 260,000, net value 204,000, true discount 21.5%. Say which reading you used.
 
 ### 3. Test the reason
 
@@ -63,7 +64,7 @@ Name the reason the buyer gave and what supports it. Sort it into one of these:
 
 ### 4. Build the counter-offer
 
-Never give without getting. Offer two options that both cost less than the request:
+Never give without getting. Offer two options, each with a lower true discount than the request. Show the money given away too, because a longer term can lower the percentage and still cost more:
 
 - **Option A** keeps the price and moves something cheaper, such as a phased start, training or a later price rise date.
 - **Option B** gives part of the discount in return for something of value: a longer term, payment up front, a larger commitment, a signature by a set date, a reference, or a wider rollout.

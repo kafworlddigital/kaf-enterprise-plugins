@@ -76,9 +76,11 @@ Score each factor from 0 to 3 and give the evidence in one line. 0 is no evidenc
 | Money | 10 | The deal earns a fair margin at a price that could win |
 | Capacity | 10 | Named people are free to write it and to deliver it |
 
-Points for a factor = weight x score / 3. Add them for a total out of 100, and show the sum.
+Points for a factor = weight x score / 3. Add them for a total out of 100, and show the sum. Round only the total.
 
-As a starting guide: 65 or more, bid. 40 to 64, bid only if the open questions come back well by a set date. Under 40, walk. Tell the user these bands are a starting point and that they should set their own from past bids. Never turn the score into a percentage chance of winning.
+If the rules ban contact, count only contact from before the ban, say the score is held down by the rules, and never treat it as a reason to make contact.
+
+As a starting guide: 65 or more, bid. 40 to 64, ask first, with a set date. Under 40, walk. A failed gate overrides the score. If the deadline for questions has passed, choose bid or walk on what is known. Tell the user these bands are a starting point and that they should set their own from past bids. Never turn the score into a percentage chance of winning.
 
 ### 5. Count the cost
 

@@ -2,7 +2,7 @@
   "name": "deal-desk-check",
   "displayName": "Deal Desk Check",
   "version": "0.1.0",
-  "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a one-page approval note.",
+  "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a short approval note.",
   "author": {
     "name": "KAF World Digital Ltd",
     "url": "https://www.kafworlddigital.com"

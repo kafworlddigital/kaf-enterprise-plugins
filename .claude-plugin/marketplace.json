@@ -14,7 +14,7 @@
     {
       "name": "deal-desk-check",
       "source": "./plugins/deal-desk-check",
-      "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a one-page approval note."
+      "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a short approval note."
     },
     {
       "name": "bid-or-walk",

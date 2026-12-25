@@ -27,7 +27,9 @@ The plan is shown in the chat, ready to copy into your own documents.
 
 ## Where the method comes from
 
-The method comes from a founder who led a CRM rollout to 1,200 global users at a large healthcare company, where he chose the CRM over an office-suite vendor's product and a custom-built option, and then spent 15 years in the Salesforce partner ecosystem delivering rollouts for other companies.
+The method comes from a founder who led a CRM rollout to 1,200 users at a large healthcare company, then spent about 15 years in the Salesforce partner ecosystem.
+
+This plugin is independent of Salesforce, and is not endorsed by or affiliated with it.
 
 ## What it uses, and what it does not
 

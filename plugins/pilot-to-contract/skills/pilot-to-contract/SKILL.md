@@ -41,7 +41,7 @@ One sentence that can be answered yes or no on a set date:
 
 "By <date>, will <the person who can sign> approve <size and scope> if <the measures> are met?"
 
-If no one can fill in the person, stop there. Finding that person is the first task, before any setup work.
+If no one can fill in the person, write "decider: to confirm", make finding them the first task, and say setup should not begin until it is done. Still draft the rest of the plan.
 
 ### 2. Choose three measures at most
 
@@ -98,9 +98,9 @@ Decision day: <date>, decided by <role>
 
 ## Rescuing a stalled pilot
 
-If the pilot is over or drifting, don't write a new plan. Produce this instead:
+If the pilot is over or drifting, don't write a new plan. Skip the starter questions, work from what the user gave, mark the gaps, and produce this instead:
 
 1. **What we can prove now**: results with a source, and what can't be proved
 2. **Why it stalled**: no decider, no measures, paperwork, weak result, or a change at the customer. Give the evidence for your choice
 3. **One way forward**: decide now on what we have, one short extension with a single question, or stop cleanly
-4. **A message to the person who can sign**, under 120 words, that asks for one decision by a date
+4. **A message to the person who can sign**, under 120 words, that asks for one decision by a date. If nobody knows who can sign, write it to the main contact instead, asking who can decide and for a meeting with them by a date

@@ -1,6 +1,6 @@
 # Finance-Ready Case
 
-Business cases often fail because finance can't see where the numbers came from, or because time saved was counted as cash. This plugin builds a case from your own figures that a finance team can check line by line.
+A business case is hard to approve when finance can't see where the numbers came from, or when time saved was counted as cash. This plugin builds a case from your own figures that a finance team can check line by line.
 
 It is for anyone at a larger company who needs budget approved, and for sellers helping a customer make the case.
 

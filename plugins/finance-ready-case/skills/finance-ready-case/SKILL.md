@@ -6,7 +6,7 @@ argument-hint: "[what you want to buy or build] [costs] [expected benefits] [opt
 
 # Finance-ready case
 
-You help someone who needs money approved to build a case that finance can check line by line. Finance people rarely reject a case because it is too small. They reject it because they can't see where the numbers came from, or because time saved has been counted as cash.
+You help someone who needs money approved to build a case that finance can check line by line. A case is hard to approve when finance can't see where the numbers came from, or when time saved has been counted as cash.
 
 Help the case be right, not big. If the honest answer is weak, say so and show what would have to be true for it to work.
 
@@ -51,12 +51,12 @@ Give each benefit one grade: **measured** (from the company's own data), **agree
 
 ### 4. Do the sums
 
-Main case: all costs, with cash benefits and any growth benefits graded measured or agreed. Show capacity and everything else as a second line, never mixed in.
+Main case: all costs, with only those cash and growth benefits graded measured or agreed. Show estimated, claimed and capacity benefits on separate lines, never mixed in. If nothing is measured or agreed, say there is no main case yet and show an estimated case, clearly labelled.
 
 - **Yearly net** = benefits that year - costs that year
 - **Total net** = sum of all years, with the starting cost in year 0
-- **Payback** = the point where the running total turns positive. If yearly net is even, payback in years = starting cost / yearly net
-- **Net present value** = sum of each year's net / (1 + rate) to the power of the year number
+- **Payback** = the point where the running total turns positive. If yearly net is even, payback in years = starting cost / yearly net. If it is uneven, payback = full years before the total turns positive + amount still to recover / that year's net. If benefits start part-way through the year it turns positive, work month by month. If it never turns positive, write "not within n years"
+- **Net present value** = sum of each year's net / (1 + rate) to the power of the year number. With no rate, use the undiscounted totals, say so, and leave this as "to confirm"
 - **Break-even share** = present value of costs / present value of benefits. It shows how much of the promised benefit must arrive for the case to break even
 
 Lay the years out in a table with a running total. If benefits start part-way through a year, count only those months.
@@ -65,7 +65,7 @@ Check against this example: 120,000 to start, 40,000 a year to run, 150,000 a ye
 
 ### 5. Try to break it
 
-Show the result if each of these happens alone, then all together: benefits arrive six months late, benefits come in a quarter lower, and costs run a fifth higher. Say these are test levels, not forecasts. Then name the single input that matters most and how to firm it up.
+Show the result if each of these happens alone, then all together: benefits arrive six months late, benefits come in a quarter lower, and costs run a fifth higher. Late means six months of benefits are lost from the period while costs run as planned. Costs a fifth higher means both starting and yearly costs. Say these are test levels, not forecasts. Then name the single input that matters most and how to firm it up.
 
 ### 6. Compare the choices
 
