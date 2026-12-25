@@ -1,0 +1,35 @@
+{
+  "name": "kaf-enterprise-plugins",
+  "description": "Claude plugins for people who sell to, buy for and run large companies. From KAF World Digital Ltd, London.",
+  "owner": {
+    "name": "KAF World Digital Ltd",
+    "url": "https://www.kafworlddigital.com"
+  },
+  "plugins": [
+    {
+      "name": "crm-rollout-planner",
+      "source": "./plugins/crm-rollout-planner",
+      "description": "Plans the rollout of a CRM to hundreds or thousands of users at a large company: the buying-group map, a phased wave plan, a champion and training plan, an adoption scorecard, the top risks with mitigations, and a one-page sponsor update. Salesforce first, but works for any CRM."
+    },
+    {
+      "name": "deal-desk-check",
+      "source": "./plugins/deal-desk-check",
+      "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a one-page approval note."
+    },
+    {
+      "name": "bid-or-walk",
+      "source": "./plugins/bid-or-walk",
+      "description": "Helps a bid team decide whether to answer a request for proposal: must-have checks, signs the buyer already has a favourite, an evidence-based score, the questions to ask first, and a polite no-bid letter or a five-day start plan."
+    },
+    {
+      "name": "pilot-to-contract",
+      "source": "./plugins/pilot-to-contract",
+      "description": "Plans a software pilot at a large company so that it ends in a decision: one question to answer, success measures with a starting point and an owner, the price and next step agreed up front, procurement run alongside, weekly checks and a decision-day page."
+    },
+    {
+      "name": "finance-ready-case",
+      "source": "./plugins/finance-ready-case",
+      "description": "Turns a rough business case into one a finance team can check: costs and benefits from your own figures, cash savings kept apart from time saved, payback, net present value, how much can go wrong before it fails, and the questions finance will ask."
+    }
+  ]
+}

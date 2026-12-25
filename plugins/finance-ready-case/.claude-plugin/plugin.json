@@ -1,0 +1,24 @@
+{
+  "name": "finance-ready-case",
+  "displayName": "Finance-Ready Case",
+  "version": "0.1.0",
+  "description": "Turns a rough business case into one a finance team can check: costs and benefits from your own figures, cash savings kept apart from time saved, payback, net present value, how much can go wrong before it fails, and the questions finance will ask.",
+  "author": {
+    "name": "KAF World Digital Ltd",
+    "url": "https://www.kafworlddigital.com"
+  },
+  "homepage": "https://www.kafworlddigital.com",
+  "repository": "https://github.com/kafworlddigital/kaf-enterprise-plugins",
+  "license": "MIT",
+  "keywords": [
+    "business-case",
+    "roi",
+    "finance",
+    "payback",
+    "npv",
+    "budget"
+  ],
+  "privacyPolicyUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/issues",
+  "documentationUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/tree/main/plugins/finance-ready-case#readme"
+}

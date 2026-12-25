@@ -1,0 +1,24 @@
+{
+  "name": "deal-desk-check",
+  "displayName": "Deal Desk Check",
+  "version": "0.1.0",
+  "description": "Checks a discount request before it goes for approval at a large company: the true discount once free months are counted, the cost of longer payment terms, margin, what to ask for in return, who needs to approve, and a one-page approval note.",
+  "author": {
+    "name": "KAF World Digital Ltd",
+    "url": "https://www.kafworlddigital.com"
+  },
+  "homepage": "https://www.kafworlddigital.com",
+  "repository": "https://github.com/kafworlddigital/kaf-enterprise-plugins",
+  "license": "MIT",
+  "keywords": [
+    "deal-desk",
+    "discount",
+    "pricing",
+    "approval",
+    "sales",
+    "revops"
+  ],
+  "privacyPolicyUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/issues",
+  "documentationUrl": "https://github.com/kafworlddigital/kaf-enterprise-plugins/tree/main/plugins/deal-desk-check#readme"
+}
